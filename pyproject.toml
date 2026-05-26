@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tokengauge"
+version = "0.1.0"
+description = "AI token usage analyzer — track, analyze, and optimize your LLM spending"
+authors = [{name = "TokenGauge"}]
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+keywords = ["ai", "llm", "tokens", "budget", "cost-tracking", "claude-code", "cursor", "hermes-agent"]
+
+[project.urls]
+Homepage = "https://github.com/File "<string>", line 1
+    import sys,json; d=json.load(sys.stdin); print(d.get(login,?))
+                                                               ^
+SyntaxError: invalid syntax/tokengauge"
+Repository = "https://github.com/File "<string>", line 1
+    import sys,json; d=json.load(sys.stdin); print(d.get(login,?))
+                                                               ^
+SyntaxError: invalid syntax/tokengauge.git"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
